@@ -1,6 +1,6 @@
 ---
 name: verify
-description: End-to-end verifications: Must be invoked automatically after UI or code changes, before reporting a task complete.
+description: End-to-end verifications. Must be invoked automatically after UI or code changes, before reporting a task complete.
 when_to_use: After editing any source file, fixing a bug, implementing a feature, or before concluding a task.
 ---
 
