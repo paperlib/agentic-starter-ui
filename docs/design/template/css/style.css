@@ -1,0 +1,44 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,600;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,800;1,800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@800&display=swap');
+
+body { font-family: Nunito, Arial, sans-serif }
+input, textarea, select, button { font-family: inherit }
+
+*, *::before, *::after { box-sizing: border-box }
+
+body {
+  background-color: #faf8f5; /* --ink-50  ----------------------------------- */
+  color: #14110f;            /* --ink-900 - default dark text for readability */
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100svh - 16px);
+}
+
+/* -- brand and logo section ------------------------------------------ */
+/* -- design specific to this brand and logo only! -------------------- */
+img.logo  { width: 2rem }
+
+#brand    { display: flex; align-items: center; font-family: "Open Sans" }
+#brand h1 { margin: 0 0.25rem; font-size: 1.875rem }
+/* -- end - brand and logo section ------------------------------------ */
+
+main {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center
+}
+
+footer {
+  font-weight: bold; font-size: smaller;
+  text-align: center; padding-top: 2em;
+  opacity: 0.75
+}
